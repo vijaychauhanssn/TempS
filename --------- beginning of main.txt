@@ -1,0 +1,111 @@
+--------- beginning of main
+--------- beginning of system
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/LoginApp
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/LoginApp
+--------- beginning of crash
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/LoginApp
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/LoginApp
+[137] BasicNetwork.logSlowRequests: HTTP response for request=<[ ] https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/LoginApp 0xf2ed1d82 NORMAL 4> [lifetime=3388], [size=872], [rc=200], [retryCount=0]
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/OTPAuthenticate
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/OTPAuthenticate
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+AutoPasteSuggestionHelper.createProactiveSuggestions():382 Failed to create item chips. Clip items are [ClipItem{ id = 1797621112487, timestamp = 1797621112492, clipItemContent = ClipItemContent{text= https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/OTPAuthenticate
+2026-12-19 00:40:25.847 32260-32260 @@@@@@URL::             com.universalsompo.meta              E  https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/OTPAuthenticate
+2026-12-19 00:40:27.904 32260-32260 @@@@@@URL::             com.universalsompo.meta              E  https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+2026-12-19 00:40:27.904 32260-32260 @@@@@@URL::             com.universalsompo.meta              E  https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus, htmlText=, itemType=0, entityType=0, uri=, groupId=-1, viewType=0}}, ClipItem{ id = 1797621112488, timestamp = 1797621112492, clipItemContent = ClipItemContent{text=https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/OTPAuthenticate, htmlText=, itemType=0, entityType=1, uri=, groupId=-1, viewType=0}}, ClipItem{ id = 1797621112489, timestamp = 1797621112492, clipItemContent = ClipItemContent{text=2026-12-19 00:40, htmlText=, itemType=0, entityType=7, uri=, groupId=-1, viewType=0}}, ClipItem{ id = 1797621112490, timestamp = 1797621112492, clipItemContent = ClipItemContent{text=32260-32260, htmlText=, itemType=0, entityType=3, uri=, groupId=-1, viewType=0}}, ClipItem{ id = 1797621112491, timestamp = 1797621112492, clipItemContent = ClipItemContent{text=com.universalsompo.meta, htmlText=, itemType=0, entityType=1, uri=, groupId=-1, viewType=0}}, ClipItem{ id = 1797621112492, timestamp = 1797621112492, clipItemContent = ClipItemContent{text=https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus, htmlText=, itemType=0, entityType=1, uri=, groupId=-1, viewType=0}}].
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetUserActiveStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetUserActiveStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/UserDocs/140844_UserProfile.png
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetCustomerCareNo
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetCustomerCareNo
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UserProfile_GetUserBasicDetails
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UserProfile_GetUserBasicDetails
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetSliderImage
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetSliderImage
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetVideoContentDetails
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetVideoContentDetails
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetRssFeed
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetRssFeed
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetPolicies
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetPolicies
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/Blogs_GetList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/Blogs_GetList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetTutorials
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetTutorials
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+[137] BasicNetwork.performRequest: Unexpected response code 400 for https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+[139] BasicNetwork.performRequest: Unexpected response code 400 for https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/LoginApp
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/LoginApp
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/OTPAuthenticate
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/OTPAuthenticate
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetUserActiveStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetUserActiveStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/UserDocs/140844_UserProfile.png
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetCustomerCareNo
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetCustomerCareNo
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UserProfile_GetUserBasicDetails
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UserProfile_GetUserBasicDetails
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetSliderImage
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetSliderImage
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetVideoContentDetails
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetVideoContentDetails
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetRssFeed
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/GetRssFeed
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetPolicies
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetPolicies
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/Blogs_GetList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/Blogs_GetList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetTutorials
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetTutorials
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/UserDocs/140844_UserProfile.png
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetPolicyList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetPolicyList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetAllList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetAllList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetPolicyList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetPolicyList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetAllList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/UnivSompo_GetAllList
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogDataPush
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/CheckUserDeviceStatus
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
+https://mobile.universalsompo.in/Mobile_API/AL_Mobile_App.svc/AppUserLogInsert
